@@ -1,0 +1,3 @@
+- insert:
+    - id: connection-banner
+      name: dsh-plugin-connection-banner
